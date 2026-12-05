@@ -13,7 +13,7 @@
   "dependencies": {
     "@ei/trpc": "workspace:*",
     "@trpc/server": "catalog:",
-    "ws": "^8.14.2"
+    "ws": "^8.23.0"
   },
   "devDependencies": {
     "@ei/tsconfig": "workspace:*",
