@@ -43,7 +43,7 @@
     "i18next-fs-backend": "^1.1.1",
     "lodash": "^4.17.21",
     "moment": "^2.29.4",
-    "nanoid": "^5.0.9",
+    "nanoid": "^5.1.16",
     "node-canvas-with-twemoji-and-discord-emoji": "^1.2.2",
     "node-fetch": "^3.1.1",
     "source-map-support": "^0.5.19",
